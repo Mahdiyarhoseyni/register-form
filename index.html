@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>فرم ثبت‌نام</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <main>
+    <h1>فرم ثبت‌نام دوره</h1>
+    <form id="registerForm">
+      <label>نام و نام خانوادگی</label>
+      <input name="fullName" required>
+
+      <label>نام دوره</label>
+      <input name="courseName" required>
+
+      <label>هزینه دوره</label>
+      <input name="cost" required>
+
+      <label>نوع پرداخت</label>
+      <select name="paymentType" required>
+        <option value="نقدی">نقدی</option>
+        <option value="اقساط">اقساط</option>
+      </select>
+
+      <label>شماره تماس</label>
+      <input name="phone" required>
+
+      <label>کد ملی</label>
+      <input name="nationalCode" required>
+
+      <label>آدرس</label>
+      <textarea name="address" rows="3" required></textarea>
+
+      <button type="submit">ثبت‌نام</button>
+    </form>
+    <p id="responseMsg"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
